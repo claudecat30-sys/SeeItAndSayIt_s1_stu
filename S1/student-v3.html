@@ -4717,7 +4717,7 @@ async function exBoardYN(A,id){const e=EX.find(x=>x.id===id);await actReady();co
 
 /* ===== 全站自動發音鍵：凡是有中文或英文句子的文字塊，後面自動加 🔊（中英文都可念） ===== */
 (function(){
- const SKIP='button,input,textarea,select,option,a,svg,canvas,video,audio,#top,header,nav,.say,.gsay,.asay,[data-nosay],.gzon,.gzw,.gzstage,.pg,.bk,.spread,.wrbox,.wrpad,.adcue,.toast,.ov .x';
+ const SKIP='button,input,textarea,select,option,a,svg,canvas,video,audio,#top,header,nav,.say,.gsay,.asay,[data-nosay],.gzon,.gzw,.gzstage,.pg,.bk,.spread,.wrbox,.wrpad,.adcue,.toast,.ov .x,.wcard,.bgov';
  const BLOCK=/^(DIV|P|LI|UL|OL|H1|H2|H3|H4|H5|SECTION|TABLE|TR|TD|DL|DD|DT|FORM|ARTICLE|BLOCKQUOTE|PRE|IMG|CANVAS|VIDEO|SVG|BUTTON|INPUT|TEXTAREA|SELECT|LABEL)$/;
  function tx(el){return (el.innerText||'').replace(/🔊/g,'').replace(/\s+/g,' ').trim()}
  function ok(el){
