@@ -1,0 +1,30 @@
+DINO玩英語 See It and Say It 1 · 影片放置說明
+================================================
+把影片檔（MP4）照下面的檔名放進這個 videos 資料夾，
+「正式教案上課」的每一段和「影片專區」就會自動播放。
+（App 裡「影片專區 → 全部檔名清單」可以看到每個檔名用在第幾次課。）
+
+自然發音（每個字母一部）
+  ph-a.mp4  ph-b.mp4  ph-c.mp4 …… ph-z.mp4
+
+歌曲 · 暖身
+  song-abc.mp4          ABC Song 字母歌（第 1–9 次課暖身）
+  warm-10.mp4 …… warm-21.mp4   第 10–21 次課暖身歌謠
+  pta-song.mp4          家長日表演歌曲
+  pta-show.mp4          家長日表演示範
+
+讀本動畫（Classroom Readers）
+  rd-1.mp4 …… rd-6.mp4  Lesson One（A–D）…… Lesson Six（V–Z）
+
+活動本（Classroom Activities），每課三部，01–15 課：
+  （第 1–15 課的「對話」、第 3／9／12 課的口說練習、數數歌已經放在 anim 資料夾，
+    是「動畫專區」用的，不用再放；要換成別的影片請寫在 videos.js 的 VIDLIST。）
+  ca-01-dlg.mp4    第 1 課 對話
+  ca-01-play.mp4   第 1 課 Playing 句子動作
+  ca-01-oral.mp4   第 1 課 Oral Practice 口說
+  …… ca-15-dlg.mp4  ca-15-play.mp4  ca-15-oral.mp4
+
+EEC 會話
+  eec-1.mp4 …… eec-6.mp4   EEC 1 Lesson 1–6
+
+一課要多加影片、或影片放在網站上：請打開 videos.js 照裡面的說明填寫。
